@@ -1,0 +1,6 @@
+{
+  "name": "BIPSA - SOLAR",
+  "description": "Premium solar energy and agriculture service platform for BIPSA SOLAR - AGREE SOLUTION & SERVICE with customer applications, document and ZIP handling, live installation tracking, and developer admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
